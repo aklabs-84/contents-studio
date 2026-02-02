@@ -203,7 +203,7 @@ export class MultiAIClient {
         return (await res.json()).data[0].url;
     }
 
-    private async _googleImageGen(model: string, prompt: string, options: ImageGenOptions) {
+    private async _googleImageGen(model: string, prompt: string, _options: ImageGenOptions) {
         // Use the passed model (e.g. gemini-3-pro-image-preview)
         const res = await fetch(
             `${this.GOOGLE_BASE_URL}/v1beta/models/${model}:generateContent?key=${this.keys.google}`,
